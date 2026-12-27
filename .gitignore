@@ -1,0 +1,62 @@
+# Rust & Cargo
+/target/
+**/target/
+Cargo.lock.bak
+**/*.rs.bk
+*.pdb
+
+# Node / Vite / Frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Tauri Desktop & Mobile build artifacts
+apps/client/src-tauri/gen/android/app/build/
+apps/client/src-tauri/gen/android/.gradle/
+apps/client/src-tauri/gen/android/local.properties
+apps/client/src-tauri/gen/apple/build/
+apps/client/src-tauri/target/
+*.apk
+*.aab
+*.ipa
+*.AppImage
+*.deb
+*.rpm
+*.dmg
+*.msi
+
+# Local runtime state, secrets, and heavy external assets (NEVER commit)
+.env
+.env.*
+!.env.example
+config/config.toml
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+data/
+sync_local/
+tts_cache/
+dicts/
+*.dic
+models/
+*.onnx
+*.gguf
+*.bin
+*.safetensors
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
